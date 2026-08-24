@@ -1,0 +1,73 @@
+.landing {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: #000 url("/landing-bg.jpg") center / cover no-repeat;
+  color: #fff;
+}
+
+.landing-copy {
+  position: absolute;
+  left: 7.5vw;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: min(92vw, 920px);
+}
+
+.landing-title {
+  margin: 0;
+  font-size: clamp(52px, 6.8vw, 96px);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 0.95;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.landing-title span {
+  color: #22e36a;
+}
+
+.landing-desc {
+  margin: 18px 0 0;
+  font-size: clamp(14px, 1.15vw, 18px);
+  font-weight: 400;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.92);
+  white-space: nowrap;
+}
+
+.landing-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 28px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 6px;
+  background: #22e36a;
+  color: #04140c;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.landing-cta:hover {
+  background: #3aef7a;
+}
+
+@media (max-width: 760px) {
+  .landing-copy {
+    left: 6vw;
+    right: 6vw;
+    max-width: none;
+  }
+
+  .landing-title,
+  .landing-desc {
+    white-space: normal;
+  }
+}
